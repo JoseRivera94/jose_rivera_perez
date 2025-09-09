@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurante Chileno</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      background-color: #fdfdfd;
+    }
+    header, section {
+      margin-bottom: 30px;
+    }
+    h1, h2 {
+      color: #d32f2f;
+    }
+    label {
+      font-weight: bold;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      margin-top: 4px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+    input[type="submit"] {
+      background-color: #d32f2f;
+      color: white;
+      border: none;
+      cursor: pointer;
+      width: auto;
+      padding: 10px 20px;
+    }
+    input[type="submit"]:hover {
+      background-color: #b71c1c;
+    }
+    iframe {
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado principal -->
+  <header>
+    <h1>Restaurante Sabores de Chile</h1>
+    <p>Bienvenidos a nuestro rincón gastronómico. Descubre los sabores auténticos del sur del mundo, en una experiencia culinaria inolvidable para todos los paladares.</p>
+  </header>
+
+  <!-- Menú del restaurante -->
+  <section>
+    <h2>Platos</h2>
+    <ul>
+      <li>Empanadas de pino</li>
+      <li>Cazuela</li>
+      <li>Pastel de choclo</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Bebidas</h2>
+    <ul>
+      <li>Mote con huesillo</li>
+      <li>Vino chileno</li>
+      <li>Pisco sour</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Postres</h2>
+    <ul>
+      <li>Leche asada</li>
+      <li>Torta de mil hojas</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Especialidades de la casa</h2>
+    <ul>
+      <li>Curanto en olla</li>
+      <li>Chupe de mariscos</li>
+    </ul>
+  </section>
+
+  <!-- Promociones -->
+  <section>
+    <h2>Promociones Especiales</h2>
+    <p>Aprovecha nuestro menú especial de almuerzo ejecutivo de lunes a viernes. Incluye bebida y postre.</p>
+  </section>
+
+  <!-- Formulario de acceso -->
+  <section id="formulario-acceso">
+    <h2>Acceso a la Página</h2>
+    <form action="login.php" method="post">
+      <label for="usuario">Nombre de usuario:</label>
+      <input type="text" id="usuario" name="usuario" required>
+
+      <label for="contrasena">Contraseña:</label>
+      <input type="password" id="contrasena" name="contrasena" required>
+
+      <input type="submit" value="Enviar">
+    </form>
+  </section>
+
+  <!-- Formulario de registro -->
+  <section id="registro-usuarios">
+    <h2>Registro de Nuevos Usuarios</h2>
+    <form action="registro.php" method="post">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" name="nombre" required>
+
+      <label for="apellido">Apellido:</label>
+      <input type="text" id="apellido" name="apellido" required>
+
+      <label for="tipo-doc">Tipo de documento:</label>
+      <select id="tipo-doc" name="tipo-doc" required>
+        <option value="">Seleccione una opción</option>
+        <option value="dni">DNI</option>
+        <option value="rut">RUT</option>
+        <option value="cedula">Cédula</option>
+        <option value="pasaporte">Pasaporte</option>
+      </select>
+
+      <label for="num-doc">Número de documento:</label>
+      <input type="text" id="num-doc" name="num-doc" required>
+
+      <label for="fecha-nac">Fecha de nacimiento:</label>
+      <input type="date" id="fecha-nac" name="fecha-nac" required>
+
+      <label>Sexo:</label>
+      <input type="radio" id="masculino" name="sexo" value="masculino">
+      <label for="masculino">Masculino</label>
+      <input type="radio" id="femenino" name="sexo" value="femenino">
+      <label for="femenino">Femenino</label>
+
+      <label for="email">Correo electrónico:</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="telefono">Teléfono móvil:</label>
+      <input type="tel" id="telefono" name="telefono" pattern="[0-9]{8,12}" required>
+
+      <label for="comentarios">Comentarios:</label>
+      <textarea id="comentarios" name="comentarios" rows="4" cols="50"></textarea>
+
+      <input type="submit" value="Registrar">
+    </form>
+  </section>
+
+  <!-- Sección de videos relacionados -->
+  <section id="videos-relacionados">
+    <h2>Videos relacionados</h2>
+    <p>Conozca la preparación de platos típicos de nuestra cocina chilena:</p>
+    <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/1P2fpKTnMLo" 
+            title="Preparación de empanadas chilenas" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+    </iframe>
+  </section>
+
+</body>
+</html>
